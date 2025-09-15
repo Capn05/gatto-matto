@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Heart, Users, CheckCircle, Camera, Sparkles } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Heart, Users, CheckCircle, Camera } from "lucide-react";
 import { SubscriptionTiers } from "@/components/SubscriptionTiers";
 import { SocialProofSection } from "@/components/SocialProofSection";
 import { FAQSection } from "@/components/FAQSection";
@@ -54,7 +54,7 @@ export default function Home() {
               </h1>
               
               <p className="text-xl text-gray-600 mb-6 leading-relaxed">
-                The world's first subscription service for fashionable cat hats that solve shedding while making your feline Instagram-ready.
+                The world&apos;s first subscription service for fashionable cat hats that solve shedding while making your feline Instagram-ready.
               </p>
               
               <div className="flex items-center gap-4 text-sm text-gray-500 mb-8">
@@ -183,7 +183,7 @@ export default function Home() {
                     <li className="flex items-start gap-3">
                       <div className="w-2 h-2 bg-red-500 rounded-full mt-3 flex-shrink-0"></div>
                       <div>
-                        <strong className="text-gray-900">No Style Options:</strong> Our precious felines have zero fashion choices while we're out here serving looks daily.
+                        <strong className="text-gray-900">No Style Options:</strong> Our precious felines have zero fashion choices while we&apos;re out here serving looks daily.
                       </div>
                     </li>
                     <li className="flex items-start gap-3">
@@ -201,7 +201,7 @@ export default function Home() {
                   </ul>
                   
                   <blockquote className="bg-gray-100 border-l-4 border-gray-400 p-6 my-8 italic">
-                    "I love my cat Whiskers to pieces, but I'm running out of ways to make him Instagram-worthy. And don't get me started on the shedding!"
+                    &ldquo;I love my cat Whiskers to pieces, but I&apos;m running out of ways to make him Instagram-worthy. And don&apos;t get me started on the shedding!&rdquo;
                     <footer className="text-gray-600 mt-2 not-italic">— Sarah M., devoted cat mom of 3</footer>
                   </blockquote>
                   
@@ -225,24 +225,38 @@ export default function Home() {
                   <h3 className="text-2xl font-semibold text-gray-900 mb-4">Introducing GattoMatto</h3>
                   
                   <p className="text-gray-700 mb-6">
-                    The world's first subscription service for stylish cat hats with revolutionary anti-shed technology. Think Dollar Shave Club, but for making your cat the most fashionable feline on the block while solving your shedding problems!
+                    The world&apos;s first subscription service for stylish cat hats with revolutionary anti-shed technology. Think Dollar Shave Club, but for making your cat the most fashionable feline on the block while solving your shedding problems!
                   </p>
                   
                   <div className="grid md:grid-cols-2 gap-6 my-8">
-                    {[
-                      { title: "Anti-Shed Technology", desc: "Our patented FurCatch™ fabric captures loose fur before it hits your furniture", color: "green" },
-                      { title: "Instagram-Ready Styles", desc: "From seasonal themes to high-fashion designer collaborations", color: "purple" },
-                      { title: "Monthly Surprise", desc: "New stylish hat delivered to your door every month", color: "blue" },
-                      { title: "Cat-Approved Comfort", desc: "Ultra-lightweight, breathable, and designed for feline psychology", color: "pink" }
-                    ].map((feature, idx) => (
-                      <div key={idx} className="flex items-start gap-4">
-                        <CheckCircle className={`w-6 h-6 text-${feature.color}-500 mt-1 flex-shrink-0`} />
-                        <div>
-                          <h4 className="font-semibold text-gray-900 mb-2">{feature.title}</h4>
-                          <p className="text-gray-600 text-sm">{feature.desc}</p>
-                        </div>
+                    <div className="flex items-start gap-4">
+                      <CheckCircle className="w-6 h-6 text-green-500 mt-1 flex-shrink-0" />
+                      <div>
+                        <h4 className="font-semibold text-gray-900 mb-2">Anti-Shed Technology</h4>
+                        <p className="text-gray-600 text-sm">Our patented FurCatch™ fabric captures loose fur before it hits your furniture</p>
                       </div>
-                    ))}
+                    </div>
+                    <div className="flex items-start gap-4">
+                      <CheckCircle className="w-6 h-6 text-purple-500 mt-1 flex-shrink-0" />
+                      <div>
+                        <h4 className="font-semibold text-gray-900 mb-2">Instagram-Ready Styles</h4>
+                        <p className="text-gray-600 text-sm">From seasonal themes to high-fashion designer collaborations</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start gap-4">
+                      <CheckCircle className="w-6 h-6 text-blue-500 mt-1 flex-shrink-0" />
+                      <div>
+                        <h4 className="font-semibold text-gray-900 mb-2">Monthly Surprise</h4>
+                        <p className="text-gray-600 text-sm">New stylish hat delivered to your door every month</p>
+                      </div>
+                    </div>
+                    <div className="flex items-start gap-4">
+                      <CheckCircle className="w-6 h-6 text-pink-500 mt-1 flex-shrink-0" />
+                      <div>
+                        <h4 className="font-semibold text-gray-900 mb-2">Cat-Approved Comfort</h4>
+                        <p className="text-gray-600 text-sm">Ultra-lightweight, breathable, and designed for feline psychology</p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>

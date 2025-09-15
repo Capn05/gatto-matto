@@ -12,24 +12,60 @@ export function SocialProofSection() {
           <div className="mb-12">
             <h3 className="text-xl font-semibold mb-6 text-gray-900">Project Gallery</h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-              {[
-                { title: "Prototype Testing", color: "blue", desc: "Early hat prototypes being tested" },
-                { title: "Anti-Shed Demo", color: "green", desc: "FurCatch™ technology in action" },
-                { title: "Happy Customers", color: "purple", desc: "Beta testers and their cats" },
-                { title: "Design Process", color: "orange", desc: "Behind the scenes creation" },
-                { title: "Size Testing", color: "pink", desc: "Fitting different cat breeds" },
-                { title: "Social Media", color: "indigo", desc: "Cats wearing GattoMatto hats" }
-              ].map((item, idx) => (
-                <div key={idx} className="aspect-square bg-gray-100 rounded-lg relative overflow-hidden">
-                  <div className={`absolute inset-0 flex items-center justify-center bg-gradient-to-br from-${item.color}-100 to-${item.color}-200`}>
-                    <div className="text-center p-4">
-                      <Camera className={`w-12 h-12 mx-auto text-${item.color}-400 mb-3`} />
-                      <p className={`text-${item.color}-600 font-medium mb-1`}>{item.title}</p>
-                      <p className={`text-xs text-${item.color}-500`}>[AI-Generated: {item.desc}]</p>
-                    </div>
+              <div className="aspect-square bg-gray-100 rounded-lg relative overflow-hidden">
+                <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-blue-100 to-blue-200">
+                  <div className="text-center p-4">
+                    <Camera className="w-12 h-12 mx-auto text-blue-400 mb-3" />
+                    <p className="text-blue-600 font-medium mb-1">Prototype Testing</p>
+                    <p className="text-xs text-blue-500">[AI-Generated: Early hat prototypes being tested]</p>
                   </div>
                 </div>
-              ))}
+              </div>
+              <div className="aspect-square bg-gray-100 rounded-lg relative overflow-hidden">
+                <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-green-100 to-green-200">
+                  <div className="text-center p-4">
+                    <Camera className="w-12 h-12 mx-auto text-green-400 mb-3" />
+                    <p className="text-green-600 font-medium mb-1">Anti-Shed Demo</p>
+                    <p className="text-xs text-green-500">[AI-Generated: FurCatch™ technology in action]</p>
+                  </div>
+                </div>
+              </div>
+              <div className="aspect-square bg-gray-100 rounded-lg relative overflow-hidden">
+                <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-purple-100 to-purple-200">
+                  <div className="text-center p-4">
+                    <Camera className="w-12 h-12 mx-auto text-purple-400 mb-3" />
+                    <p className="text-purple-600 font-medium mb-1">Happy Customers</p>
+                    <p className="text-xs text-purple-500">[AI-Generated: Beta testers and their cats]</p>
+                  </div>
+                </div>
+              </div>
+              <div className="aspect-square bg-gray-100 rounded-lg relative overflow-hidden">
+                <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-orange-100 to-orange-200">
+                  <div className="text-center p-4">
+                    <Camera className="w-12 h-12 mx-auto text-orange-400 mb-3" />
+                    <p className="text-orange-600 font-medium mb-1">Design Process</p>
+                    <p className="text-xs text-orange-500">[AI-Generated: Behind the scenes creation]</p>
+                  </div>
+                </div>
+              </div>
+              <div className="aspect-square bg-gray-100 rounded-lg relative overflow-hidden">
+                <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-pink-100 to-pink-200">
+                  <div className="text-center p-4">
+                    <Camera className="w-12 h-12 mx-auto text-pink-400 mb-3" />
+                    <p className="text-pink-600 font-medium mb-1">Size Testing</p>
+                    <p className="text-xs text-pink-500">[AI-Generated: Fitting different cat breeds]</p>
+                  </div>
+                </div>
+              </div>
+              <div className="aspect-square bg-gray-100 rounded-lg relative overflow-hidden">
+                <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-indigo-100 to-indigo-200">
+                  <div className="text-center p-4">
+                    <Camera className="w-12 h-12 mx-auto text-indigo-400 mb-3" />
+                    <p className="text-indigo-600 font-medium mb-1">Social Media</p>
+                    <p className="text-xs text-indigo-500">[AI-Generated: Cats wearing GattoMatto hats]</p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
           {/* Comments Section */}
@@ -51,7 +87,7 @@ export function SocialProofSection() {
                         </div>
                       </div>
                       <p className="text-gray-700 mb-2">
-                        "My cat Duchess has never looked more fabulous! As a 67-year-old cat mom, I was skeptical, but the anti-shed technology actually works - my couch is finally fur-free!"
+                        &ldquo;My cat Duchess has never looked more fabulous! As a 67-year-old cat mom, I was skeptical, but the anti-shed technology actually works - my couch is finally fur-free!&rdquo;
                       </p>
                       <div className="text-sm text-gray-500">2 days ago</div>
                     </div>
@@ -75,7 +111,7 @@ export function SocialProofSection() {
                         </div>
                       </div>
                       <p className="text-gray-700 mb-2">
-                        "My Instagram engagement has tripled since Mr. Whiskers started wearing GattoMatto hats. He's basically an influencer now! My 2.1M followers can't get enough. 🐱✨"
+                        &ldquo;My Instagram engagement has tripled since Mr. Whiskers started wearing GattoMatto hats. He&apos;s basically an influencer now! My 2.1M followers can&apos;t get enough. 🐱✨&rdquo;
                       </p>
                       <div className="text-sm text-gray-500">5 days ago</div>
                     </div>
@@ -98,7 +134,7 @@ export function SocialProofSection() {
                         </div>
                       </div>
                       <p className="text-gray-700 mb-2">
-                        "Finally! A solution that makes both me and my wife happy. Mittens looks adorable and our furniture stays clean. The team's attention to feline comfort really shows."
+                        &ldquo;Finally! A solution that makes both me and my wife happy. Mittens looks adorable and our furniture stays clean. The team&apos;s attention to feline comfort really shows.&rdquo;
                       </p>
                       <div className="text-sm text-gray-500">1 week ago</div>
                     </div>
